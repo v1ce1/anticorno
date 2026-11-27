@@ -1,6 +1,14 @@
 import type { Metadata, Viewport } from "next";
+import { Archivo } from "next/font/google";
 import { connection } from "next/server";
 import "./globals.css";
+
+const archivo = Archivo({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  display: "swap",
+  adjustFontFallback: true,
+});
 
 const description =
   "Adicione o Anti Corno às conexões do seu Discord. O bot entra no seu perfil para você não ser corno.";
@@ -65,7 +73,7 @@ export default async function RootLayout({
   await connection();
 
   return (
-    <html lang="pt-BR">
+    <html lang="pt-BR" className={archivo.className}>
       <body>{children}</body>
     </html>
   );
