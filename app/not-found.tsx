@@ -13,10 +13,15 @@ export default async function NotFound() {
 
   return (
     <SiteFrame>
-      <p className="lead">Essa página não existe.</p>
-      <Link className="cta" href="/">
-        Voltar ao início
-      </Link>
+      <section className="hero">
+        <div className="wrap hero-copy">
+          <h1>Página não encontrada</h1>
+          <p className="lead">Esse endereço não existe.</p>
+          <Link className="button" href="/">
+            Voltar ao início
+          </Link>
+        </div>
+      </section>
     </SiteFrame>
   );
 }
